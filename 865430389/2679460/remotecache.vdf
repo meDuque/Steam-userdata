@@ -1,0 +1,77 @@
+"2679460"
+{
+	"ChangeNumber"		"57"
+	"OSType"		"0"
+	"SEGA/METAPHOR/Steam/76561198825696117/save0000.sav"
+	{
+		"root"		"4"
+		"size"		"2926398"
+		"localtime"		"1760397695"
+		"time"		"1760397695"
+		"remotetime"		"1760397695"
+		"sha"		"9fcc19837d19016db182253dbba35d36cbf56108"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/METAPHOR/Steam/76561198825696117/save0001.sav"
+	{
+		"root"		"4"
+		"size"		"2868881"
+		"localtime"		"1757132184"
+		"time"		"1757132183"
+		"remotetime"		"1757132183"
+		"sha"		"158baade8dfb85006e359528e49707ba389dba39"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/METAPHOR/Steam/76561198825696117/system.sav"
+	{
+		"root"		"4"
+		"size"		"160"
+		"localtime"		"1760397597"
+		"time"		"1760397597"
+		"remotetime"		"1760397597"
+		"sha"		"9ec982c47a76e8912e0229445cf07e8a9263fa6f"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/METAPHOR/Steam/76561198825696117/save0002.sav"
+	{
+		"root"		"4"
+		"size"		"2926398"
+		"localtime"		"1757305202"
+		"time"		"1757305202"
+		"remotetime"		"1757305202"
+		"sha"		"c597c93493b087a55be3f9ec846740b5174bfdee"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/METAPHOR/Steam/76561198825696117/save0003.sav"
+	{
+		"root"		"4"
+		"size"		"2923668"
+		"localtime"		"1757306679"
+		"time"		"1757306679"
+		"remotetime"		"1757306679"
+		"sha"		"e93becf3e49db0d8df0cb00187bf1ea10ddd1d71"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/METAPHOR/Steam/76561198825696117/save0004.sav"
+	{
+		"root"		"4"
+		"size"		"2923668"
+		"localtime"		"1760397596"
+		"time"		"1760397596"
+		"remotetime"		"1760397596"
+		"sha"		"4a97f8fbb29e1515680f07aa748c3554057b5af6"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

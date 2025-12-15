@@ -1,0 +1,25 @@
+"Filters"
+{
+	"favorites"
+	{
+	}
+	"history"
+	{
+		"1"
+		{
+			"name"		"155.133.249.206:27026"
+			"address"		"155.133.249.206:27026"
+			"LastPlayed"		"1711070191"
+			"appid"		"0"
+			"accountid"		"0"
+		}
+		"2"
+		{
+			"name"		"0.0.0.1:27015"
+			"address"		"0.0.0.1:27015"
+			"LastPlayed"		"1711084047"
+			"appid"		"0"
+			"accountid"		"0"
+		}
+	}
+}

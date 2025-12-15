@@ -1,0 +1,65 @@
+"1875830"
+{
+	"ChangeNumber"		"35"
+	"OSType"		"0"
+	"SEGA/SMT5V/Steam/865430389/SysSave.sav"
+	{
+		"root"		"4"
+		"size"		"4832"
+		"localtime"		"1765669106"
+		"time"		"1765669105"
+		"remotetime"		"1765669105"
+		"sha"		"fca378210ceef0008cd12e201e3d1c9ba00847a0"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/SMT5V/Steam/865430389/GameSave01.sav"
+	{
+		"root"		"4"
+		"size"		"449680"
+		"localtime"		"1765672655"
+		"time"		"1765672654"
+		"remotetime"		"1765672654"
+		"sha"		"cf5730b6f5eaa77bd839819178013e51495dfd07"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/SMT5V/Steam/865430389/GameSave20.sav"
+	{
+		"root"		"4"
+		"size"		"449680"
+		"localtime"		"1757729958"
+		"time"		"1757729957"
+		"remotetime"		"1757729957"
+		"sha"		"51d300108b2070a163a8e8d62da8192195e08c52"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/SMT5V/Steam/865430389/GameSave02.sav"
+	{
+		"root"		"4"
+		"size"		"449680"
+		"localtime"		"1765669106"
+		"time"		"1765669105"
+		"remotetime"		"1765669105"
+		"sha"		"bb81b4e7dc113588a2d66df198d5d2f60f21e0d3"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SEGA/SMT5V/Steam/865430389/GameSave03.sav"
+	{
+		"root"		"4"
+		"size"		"449680"
+		"localtime"		"1765672404"
+		"time"		"1765672403"
+		"remotetime"		"1765672403"
+		"sha"		"06295e74ee06b0de30699fcd34abe919ef77a64c"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

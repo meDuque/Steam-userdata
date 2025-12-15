@@ -1,0 +1,29 @@
+"1794680"
+{
+	"ChangeNumber"		"10"
+	"OSType"		"0"
+	"resources/app/.webpack/renderer/LastRunBackup.sav"
+	{
+		"root"		"1"
+		"size"		"41460"
+		"localtime"		"1686707453"
+		"time"		"1686707451"
+		"remotetime"		"1686707451"
+		"sha"		"f39b1c57ac56afcf0d20b985978f0420aa81cb5a"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"SaveData"
+	{
+		"root"		"0"
+		"size"		"94211"
+		"localtime"		"1730599329"
+		"time"		"1730599328"
+		"remotetime"		"1730599328"
+		"sha"		"b475b03068a3d89a7dde489fb129972bbd7bf31c"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

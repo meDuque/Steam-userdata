@@ -1,10 +1,17 @@
 "subscribedfiles"
 {
 	"appid"		"1812620"
-	"time_last_updated"		"1"
+	"time_last_updated"		"1755728764"
 	"0"
 	{
 		"publishedfileid"		"2799087155"
-		"time_subscribed"		"1687626820"
+		"time_subscribed"		"1753650634"
+		"disabled_locally"		"0"
+	}
+	"1"
+	{
+		"publishedfileid"		"2797902118"
+		"time_subscribed"		"1714237739"
+		"disabled_locally"		"0"
 	}
 }

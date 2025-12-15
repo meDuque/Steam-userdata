@@ -1,0 +1,53 @@
+"2246340"
+{
+	"ChangeNumber"		"211"
+	"OSType"		"0"
+	"win64_save/data00-1.bin"
+	{
+		"root"		"0"
+		"size"		"98988"
+		"localtime"		"1765771864"
+		"time"		"1765771864"
+		"remotetime"		"1765771864"
+		"sha"		"9caaf28c399e9ef9353d5deaa585abaa28e1b14e"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"win64_save/data001Slot.bin"
+	{
+		"root"		"0"
+		"size"		"346860"
+		"localtime"		"1765771865"
+		"time"		"1765771865"
+		"remotetime"		"1765771865"
+		"sha"		"45eb8c0253ec4a625ee58dce2e1044b29c6492d9"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"win64_save/SS1_data001Slot.bin"
+	{
+		"root"		"0"
+		"size"		"3146524"
+		"localtime"		"1756341495"
+		"time"		"1756341494"
+		"remotetime"		"1756341494"
+		"sha"		"c18fcf3a61d8a0402b47bebac61bac2dda641278"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"win64_save/SS1_data101Slot.bin"
+	{
+		"root"		"0"
+		"size"		"262444"
+		"localtime"		"1740878704"
+		"time"		"1740878703"
+		"remotetime"		"1740878703"
+		"sha"		"0cb3679949b9c2d0183bc466aeca7bf99713545d"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

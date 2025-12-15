@@ -1,0 +1,65 @@
+"2356560"
+{
+	"ChangeNumber"		"15"
+	"OSType"		"0"
+	"mhs_slot_1.sav"
+	{
+		"root"		"0"
+		"size"		"8421552"
+		"localtime"		"1762107515"
+		"time"		"1762107514"
+		"remotetime"		"1762107514"
+		"sha"		"3574820995a46e6535708dbd4836d4876b7ff1b9"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"mhs_slot_2.sav"
+	{
+		"root"		"0"
+		"size"		"8421552"
+		"localtime"		"1727710538"
+		"time"		"1727710537"
+		"remotetime"		"1727710537"
+		"sha"		"edf06857ce50a0fb637f86f559a9ec394605419d"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"mhs_slot_3.sav"
+	{
+		"root"		"0"
+		"size"		"8421552"
+		"localtime"		"1727710538"
+		"time"		"1727710537"
+		"remotetime"		"1727710537"
+		"sha"		"edf06857ce50a0fb637f86f559a9ec394605419d"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"mhs_slot_auto.sav"
+	{
+		"root"		"0"
+		"size"		"8421552"
+		"localtime"		"1762107507"
+		"time"		"1762107507"
+		"remotetime"		"1762107507"
+		"sha"		"fd7f66a63f290938a5afd5edb87e43eaa635afe9"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"mhs_sys.sav"
+	{
+		"root"		"0"
+		"size"		"5264"
+		"localtime"		"1762107512"
+		"time"		"1762107512"
+		"remotetime"		"1762107512"
+		"sha"		"a49072618b16fdfc0cacc64af8f3024011997315"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}
