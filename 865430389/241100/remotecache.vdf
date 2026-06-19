@@ -1,12 +1,12 @@
 "241100"
 {
-	"ChangeNumber"		"13"
+	"ChangeNumber"		"15"
 	"OSType"		"0"
 	"865430389/config/1158160/controller_ps5.vdf"
 	{
 		"root"		"1"
 		"size"		"14624"
-		"localtime"		"1732569267"
+		"localtime"		"1732569260"
 		"time"		"1732569266"
 		"remotetime"		"1732569266"
 		"sha"		"25ef22fd8ae66b8e5cb35d6d6bd2e157d7924e9e"
@@ -18,10 +18,22 @@
 	{
 		"root"		"1"
 		"size"		"13959"
-		"localtime"		"1749831294"
+		"localtime"		"1749831287"
 		"time"		"1749831293"
 		"remotetime"		"1749831293"
 		"sha"		"402ea04f9c60e12181890926991bf43292ac3adf"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"865430389/config/2679460/controller_ps4.vdf"
+	{
+		"root"		"1"
+		"size"		"19470"
+		"localtime"		"1755789975"
+		"time"		"1755789982"
+		"remotetime"		"1755789982"
+		"sha"		"f85b4f40029eeb106900def8742915a6efdf1eaa"
 		"syncstate"		"1"
 		"persiststate"		"0"
 		"platformstosync2"		"-1"
@@ -30,7 +42,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1652888749"
+		"localtime"		"1652888741"
 		"time"		"1652888748"
 		"remotetime"		"1652888748"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -42,7 +54,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1707064738"
+		"localtime"		"1707064731"
 		"time"		"1707064738"
 		"remotetime"		"1707064738"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -54,7 +66,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1675899470"
+		"localtime"		"1675899462"
 		"time"		"1675899469"
 		"remotetime"		"1675899469"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -66,7 +78,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1653436596"
+		"localtime"		"1653436588"
 		"time"		"1653436595"
 		"remotetime"		"1653436595"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -78,7 +90,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1755530802"
+		"localtime"		"1755530794"
 		"time"		"1755530801"
 		"remotetime"		"1755530801"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -90,7 +102,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1705787417"
+		"localtime"		"1705787409"
 		"time"		"1705787416"
 		"remotetime"		"1705787416"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -102,7 +114,7 @@
 	{
 		"root"		"1"
 		"size"		"93"
-		"localtime"		"1732077678"
+		"localtime"		"1732077671"
 		"time"		"1732077678"
 		"remotetime"		"1732077678"
 		"sha"		"01a78b830eed06a3b8c767f7400f5c9679330066"
@@ -114,9 +126,21 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1734574506"
+		"localtime"		"1734574498"
 		"time"		"1734574505"
 		"remotetime"		"1734574505"
+		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"865430389/config/configset_58103139b22d.vdf"
+	{
+		"root"		"1"
+		"size"		"24"
+		"localtime"		"1773268514"
+		"time"		"1773268521"
+		"remotetime"		"1773268521"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
 		"syncstate"		"1"
 		"persiststate"		"0"
@@ -126,7 +150,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1653778542"
+		"localtime"		"1653778534"
 		"time"		"1653778541"
 		"remotetime"		"1653778541"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -138,9 +162,9 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1755790414"
-		"time"		"1755790413"
-		"remotetime"		"1755790413"
+		"localtime"		"1653774120"
+		"time"		"1653774127"
+		"remotetime"		"1653774127"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
 		"syncstate"		"1"
 		"persiststate"		"0"
@@ -150,7 +174,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1692804019"
+		"localtime"		"1692804011"
 		"time"		"1692804018"
 		"remotetime"		"1692804018"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -162,7 +186,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1656779977"
+		"localtime"		"1656779969"
 		"time"		"1656779976"
 		"remotetime"		"1656779976"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -174,7 +198,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1680316220"
+		"localtime"		"1680316212"
 		"time"		"1680316219"
 		"remotetime"		"1680316219"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -186,7 +210,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1657935074"
+		"localtime"		"1657935066"
 		"time"		"1657935073"
 		"remotetime"		"1657935073"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -198,7 +222,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1705720824"
+		"localtime"		"1705720816"
 		"time"		"1705720823"
 		"remotetime"		"1705720823"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -210,7 +234,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1734803105"
+		"localtime"		"1734803097"
 		"time"		"1734803104"
 		"remotetime"		"1734803104"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -222,7 +246,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1729190964"
+		"localtime"		"1729190956"
 		"time"		"1729190963"
 		"remotetime"		"1729190963"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -234,7 +258,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1755530801"
+		"localtime"		"1755530793"
 		"time"		"1755530800"
 		"remotetime"		"1755530800"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -246,7 +270,7 @@
 	{
 		"root"		"1"
 		"size"		"68"
-		"localtime"		"1755790414"
+		"localtime"		"1755790406"
 		"time"		"1755790413"
 		"remotetime"		"1755790413"
 		"sha"		"630f423e47be020642521766c00cf344c40e7f50"
@@ -258,7 +282,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1734574506"
+		"localtime"		"1734574498"
 		"time"		"1734574505"
 		"remotetime"		"1734574505"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -270,7 +294,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1707064739"
+		"localtime"		"1707064731"
 		"time"		"1707064738"
 		"remotetime"		"1707064738"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -282,7 +306,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1675899469"
+		"localtime"		"1675899462"
 		"time"		"1675899469"
 		"remotetime"		"1675899469"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -294,10 +318,22 @@
 	{
 		"root"		"1"
 		"size"		"59"
-		"localtime"		"1749831293"
+		"localtime"		"1749831286"
 		"time"		"1749831293"
 		"remotetime"		"1749831293"
 		"sha"		"e5ef76d132f31fe261c3e981cd259d7298c1567a"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"865430389/config/configset_DSa0fa9ceb25d5.vdf"
+	{
+		"root"		"1"
+		"size"		"24"
+		"localtime"		"1769181889"
+		"time"		"1769181896"
+		"remotetime"		"1769181896"
+		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
 		"syncstate"		"1"
 		"persiststate"		"0"
 		"platformstosync2"		"-1"
@@ -306,7 +342,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1721184956"
+		"localtime"		"1721184949"
 		"time"		"1721184956"
 		"remotetime"		"1721184956"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -318,7 +354,7 @@
 	{
 		"root"		"1"
 		"size"		"24"
-		"localtime"		"1729190963"
+		"localtime"		"1729190956"
 		"time"		"1729190963"
 		"remotetime"		"1729190963"
 		"sha"		"7d831e6ab7dc4f8bed495c9230fd4737b8f800de"
@@ -330,7 +366,7 @@
 	{
 		"root"		"1"
 		"size"		"693"
-		"localtime"		"1683426497"
+		"localtime"		"1683426489"
 		"time"		"1683426496"
 		"remotetime"		"1683426496"
 		"sha"		"415e4a172c2d776131a9acc36ca33d78c7d305a1"
@@ -342,7 +378,7 @@
 	{
 		"root"		"1"
 		"size"		"706"
-		"localtime"		"1707064739"
+		"localtime"		"1707064731"
 		"time"		"1707064738"
 		"remotetime"		"1707064738"
 		"sha"		"4cfdd10aab1bfeafb67e55be6e1cceba48fac668"
@@ -354,7 +390,7 @@
 	{
 		"root"		"1"
 		"size"		"706"
-		"localtime"		"1699843229"
+		"localtime"		"1699843221"
 		"time"		"1699843228"
 		"remotetime"		"1699843228"
 		"sha"		"4cfdd10aab1bfeafb67e55be6e1cceba48fac668"
@@ -366,7 +402,7 @@
 	{
 		"root"		"1"
 		"size"		"664"
-		"localtime"		"1652887724"
+		"localtime"		"1652887716"
 		"time"		"1652887723"
 		"remotetime"		"1652887723"
 		"sha"		"e6ea2c70d5b8d2e3a3824e123e4b1bec4e14ee92"
@@ -378,7 +414,7 @@
 	{
 		"root"		"1"
 		"size"		"824"
-		"localtime"		"1755530802"
+		"localtime"		"1755530794"
 		"time"		"1755530801"
 		"remotetime"		"1755530801"
 		"sha"		"174e7ddf9ae604b5572631b1e727e6cd5103e991"
@@ -390,7 +426,7 @@
 	{
 		"root"		"1"
 		"size"		"1408"
-		"localtime"		"1703566567"
+		"localtime"		"1703566559"
 		"time"		"1703566566"
 		"remotetime"		"1703566566"
 		"sha"		"47f973d4c57e268fb1de4895237144b0975ce2a4"
@@ -402,7 +438,7 @@
 	{
 		"root"		"1"
 		"size"		"1408"
-		"localtime"		"1703566881"
+		"localtime"		"1703566873"
 		"time"		"1703566880"
 		"remotetime"		"1703566880"
 		"sha"		"47f973d4c57e268fb1de4895237144b0975ce2a4"
@@ -414,10 +450,22 @@
 	{
 		"root"		"1"
 		"size"		"1408"
-		"localtime"		"1703566900"
+		"localtime"		"1703566893"
 		"time"		"1703566900"
 		"remotetime"		"1703566900"
 		"sha"		"47f973d4c57e268fb1de4895237144b0975ce2a4"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"865430389/config/preferences_58103139b22d.vdf"
+	{
+		"root"		"1"
+		"size"		"1071"
+		"localtime"		"1773268514"
+		"time"		"1773268521"
+		"remotetime"		"1773268521"
+		"sha"		"6bb0bac228bc71f653dbf44229d3d268a52e1b3c"
 		"syncstate"		"1"
 		"persiststate"		"0"
 		"platformstosync2"		"-1"
@@ -426,7 +474,7 @@
 	{
 		"root"		"1"
 		"size"		"947"
-		"localtime"		"1692405159"
+		"localtime"		"1692405151"
 		"time"		"1692405158"
 		"remotetime"		"1692405158"
 		"sha"		"f49550ae9534a61297338fcfe1816a0d98d87c85"
@@ -438,7 +486,7 @@
 	{
 		"root"		"1"
 		"size"		"755"
-		"localtime"		"1656775840"
+		"localtime"		"1656775832"
 		"time"		"1656775839"
 		"remotetime"		"1656775839"
 		"sha"		"d3b7fef2c264f571e247f72d82728a473e080b59"
@@ -450,7 +498,7 @@
 	{
 		"root"		"1"
 		"size"		"1001"
-		"localtime"		"1755789952"
+		"localtime"		"1755789945"
 		"time"		"1755789951"
 		"remotetime"		"1755789951"
 		"sha"		"ef6036d52a0015dcd4f60e34a3b699ea47b6894f"
@@ -462,7 +510,7 @@
 	{
 		"root"		"1"
 		"size"		"947"
-		"localtime"		"1688521052"
+		"localtime"		"1688521044"
 		"time"		"1688521051"
 		"remotetime"		"1688521051"
 		"sha"		"f49550ae9534a61297338fcfe1816a0d98d87c85"
@@ -474,7 +522,7 @@
 	{
 		"root"		"1"
 		"size"		"947"
-		"localtime"		"1693538325"
+		"localtime"		"1693538317"
 		"time"		"1693538324"
 		"remotetime"		"1693538324"
 		"sha"		"f49550ae9534a61297338fcfe1816a0d98d87c85"
@@ -486,7 +534,7 @@
 	{
 		"root"		"1"
 		"size"		"775"
-		"localtime"		"1656779045"
+		"localtime"		"1656779037"
 		"time"		"1656779044"
 		"remotetime"		"1656779044"
 		"sha"		"fc0199dd027251398537c4c4bd218cb01c39667d"
@@ -498,7 +546,7 @@
 	{
 		"root"		"1"
 		"size"		"947"
-		"localtime"		"1683004981"
+		"localtime"		"1683004973"
 		"time"		"1683004980"
 		"remotetime"		"1683004980"
 		"sha"		"f49550ae9534a61297338fcfe1816a0d98d87c85"
@@ -510,7 +558,7 @@
 	{
 		"root"		"1"
 		"size"		"926"
-		"localtime"		"1681876381"
+		"localtime"		"1681876373"
 		"time"		"1681876380"
 		"remotetime"		"1681876380"
 		"sha"		"a7d6e8323843181285a323def0e71f066d21c908"
@@ -522,7 +570,7 @@
 	{
 		"root"		"1"
 		"size"		"775"
-		"localtime"		"1657934475"
+		"localtime"		"1657934467"
 		"time"		"1657934474"
 		"remotetime"		"1657934474"
 		"sha"		"fc0199dd027251398537c4c4bd218cb01c39667d"
@@ -534,7 +582,7 @@
 	{
 		"root"		"1"
 		"size"		"1386"
-		"localtime"		"1703630940"
+		"localtime"		"1703630932"
 		"time"		"1703630939"
 		"remotetime"		"1703630939"
 		"sha"		"ac57010decb90a852bdfcffda923bc35af8d627e"
@@ -546,7 +594,7 @@
 	{
 		"root"		"1"
 		"size"		"1386"
-		"localtime"		"1703630964"
+		"localtime"		"1703630956"
 		"time"		"1703630963"
 		"remotetime"		"1703630963"
 		"sha"		"ac57010decb90a852bdfcffda923bc35af8d627e"
@@ -558,10 +606,22 @@
 	{
 		"root"		"1"
 		"size"		"1022"
-		"localtime"		"1732569191"
+		"localtime"		"1732569183"
 		"time"		"1732569190"
 		"remotetime"		"1732569190"
 		"sha"		"9f37616e29a8837b2eea3f316fdf9ac573337cee"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"865430389/config/preferences_DSa0fa9ceb25d5.vdf"
+	{
+		"root"		"1"
+		"size"		"1108"
+		"localtime"		"1769181889"
+		"time"		"1769181896"
+		"remotetime"		"1769181896"
+		"sha"		"921a8bc4de53c211f387f2a14831c0fb574caaf9"
 		"syncstate"		"1"
 		"persiststate"		"0"
 		"platformstosync2"		"-1"
@@ -570,7 +630,7 @@
 	{
 		"root"		"1"
 		"size"		"1547"
-		"localtime"		"1721184956"
+		"localtime"		"1721184949"
 		"time"		"1721184956"
 		"remotetime"		"1721184956"
 		"sha"		"39ceb36eff2f3ba67580203dafdadacc5ef6e9a2"
@@ -582,7 +642,7 @@
 	{
 		"root"		"1"
 		"size"		"1521"
-		"localtime"		"1729190964"
+		"localtime"		"1729190957"
 		"time"		"1729190964"
 		"remotetime"		"1729190964"
 		"sha"		"8f2f6fa4528833238cd37c2da0f2dedb9dc5fd43"
@@ -594,7 +654,7 @@
 	{
 		"root"		"0"
 		"size"		"12117"
-		"localtime"		"1531863604"
+		"localtime"		"1531863596"
 		"time"		"1531863603"
 		"remotetime"		"1531863603"
 		"sha"		"ac57ddd625c04c34f12a550eddd39f92fd9d22e6"
@@ -606,22 +666,10 @@
 	{
 		"root"		"0"
 		"size"		"525"
-		"localtime"		"1624935043"
+		"localtime"		"1624935036"
 		"time"		"1624935043"
 		"remotetime"		"1624935043"
 		"sha"		"e3fdddb7eff43873cf13e7874ee3ae3d8b1d4a2e"
-		"syncstate"		"1"
-		"persiststate"		"0"
-		"platformstosync2"		"-1"
-	}
-	"865430389/config/2679460/controller_ps4.vdf"
-	{
-		"root"		"1"
-		"size"		"19470"
-		"localtime"		"1755789983"
-		"time"		"1755789982"
-		"remotetime"		"1755789982"
-		"sha"		"f85b4f40029eeb106900def8742915a6efdf1eaa"
 		"syncstate"		"1"
 		"persiststate"		"0"
 		"platformstosync2"		"-1"

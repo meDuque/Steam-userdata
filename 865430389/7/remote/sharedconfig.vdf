@@ -6,7 +6,7 @@
 		{
 			"Steam"
 			{
-				"SurveyDate"		"2018-04-02"
+				"SurveyDate"		"2026-04-14"
 				"SurveyDateVersion"		"-2640404860309612484"
 				"StartMenuShortcutCheck"		"1"
 				"DesktopShortcutCheck"		"1"
@@ -15,27 +15,7 @@
 	}
 	"JSClientStorage"
 	{
-		"spotlight.review.2679460"
-		{
-			"rgPromptDismissals"		"3"
-			"bWasAskedToRevise"		"0"
-		}
-		"spotlight.review.1812620"
-		{
-			"rgPromptDismissals"		"4"
-			"bWasAskedToRevise"		"0"
-		}
-		"spotlight.review.2141910"
-		{
-			"rgPromptDismissals"		"2"
-			"bWasAskedToRevise"		"0"
-		}
-		"timeline_intro"
-		{
-			"rtSeen"		"1756485376"
-			"rtLinkDismissed"		"0"
-		}
-		"spotlight.review.1875830"
+		"spotlight.review.3265700"
 		{
 			"rgPromptDismissals"		"3"
 			"bWasAskedToRevise"		"0"
@@ -43,26 +23,11 @@
 		"spotlight.review.2246340"
 		{
 			"rgPromptDismissals"		"3"
-			"bWasAskedToRevise"		"0"
+			"bWasAskedToRevise"		"1"
 		}
-		"spotlight.review.2356560"
+		"spotlight.review.1812620"
 		{
-			"rgPromptDismissals"		"3"
-			"bWasAskedToRevise"		"0"
-		}
-		"spotlight.review.431960"
-		{
-			"rgPromptDismissals"		"2"
-			"bWasAskedToRevise"		"0"
-		}
-		"spotlight.review.582010"
-		{
-			"rgPromptDismissals"		"3"
-			"bWasAskedToRevise"		"0"
-		}
-		"spotlight.review.315210"
-		{
-			"rgPromptDismissals"		"1"
+			"rgPromptDismissals"		"4"
 			"bWasAskedToRevise"		"0"
 		}
 	}

@@ -1,0 +1,41 @@
+"550"
+{
+	"ChangeNumber"		"1"
+	"OSType"		"0"
+	"cfg/config.cfg"
+	{
+		"root"		"0"
+		"size"		"7384"
+		"localtime"		"1779583568"
+		"time"		"1779583595"
+		"remotetime"		"1779583595"
+		"sha"		"17b6b5980b77318afdf8695f04d97c802e56f321"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"materials/vgui/logos/spray.vtf"
+	{
+		"root"		"0"
+		"size"		"22104"
+		"localtime"		"1779583568"
+		"time"		"1779583595"
+		"remotetime"		"1779583595"
+		"sha"		"1b4ef3f58e09382b5b75253c0eca69b3831d9160"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"materials/vgui/logos/spray.vmt"
+	{
+		"root"		"0"
+		"size"		"115"
+		"localtime"		"1779583568"
+		"time"		"1779583595"
+		"remotetime"		"1779583595"
+		"sha"		"76a19efd20f2b337937f098441d9b5ce1df60ac5"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

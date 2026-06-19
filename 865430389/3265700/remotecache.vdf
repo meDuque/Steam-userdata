@@ -1,0 +1,29 @@
+"3265700"
+{
+	"ChangeNumber"		"17"
+	"OSType"		"0"
+	"Nosebleed Interactive/Vampire Crawlers/Save/SettingsData.save"
+	{
+		"root"		"12"
+		"size"		"1588"
+		"localtime"		"1778298128"
+		"time"		"1778298146"
+		"remotetime"		"1778298146"
+		"sha"		"0b863008587d798fb41e44efc256acb6c02c16da"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+	"Nosebleed Interactive/Vampire Crawlers/Save/SaveProfile0.save"
+	{
+		"root"		"12"
+		"size"		"375725"
+		"localtime"		"1778301153"
+		"time"		"1778301171"
+		"remotetime"		"1778301171"
+		"sha"		"0dee404609469b200372900f82c7848b25a60ed4"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}

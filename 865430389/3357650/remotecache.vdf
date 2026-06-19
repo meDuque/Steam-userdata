@@ -1,0 +1,17 @@
+"3357650"
+{
+	"ChangeNumber"		"1"
+	"OSType"		"0"
+	"win64_save/data00-1.bin"
+	{
+		"root"		"0"
+		"size"		"131756"
+		"localtime"		"1776470580"
+		"time"		"1776470588"
+		"remotetime"		"1776470588"
+		"sha"		"27a86092bfce7c12a5059c7b0fd802ea219f17da"
+		"syncstate"		"1"
+		"persiststate"		"0"
+		"platformstosync2"		"-1"
+	}
+}
